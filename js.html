@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JS Practice</title>
+  </head>
+  <style>
+    body{
+        cursor: pointer;
+    }
+  </style>
+  <body>
+    <!-- First method -->
+    <!-- <div>
+      <img id="main" width="500px" src="./img_4.jpg" alt="" />
+    </div>
+    <div>
+      <img id="pic1" onclick="ChangeImage(this)" width="122px"  src="./img_1.jpg" alt="" />
+      <img id="pic2" onclick="ChangeImage(this)" width="122px" src="./img_2.jpg" alt="" />
+      <img id="pic3" onclick="ChangeImage(this)" width="122px" src="./img_3.jpg" alt="" />
+      <img id="pic4" onclick="ChangeImage(this)" width="122px" src="./img_4.jpg" alt="" />
+    </div> -->
+    <!-- 2ND METHOD -->
+    <div>
+      <img id="main" width="500px" src="./img_4.jpg" alt="" />
+    </div>
+    <div>
+      <img id="pic1" width="122px"  src="./img_1.jpg" alt="" />
+      <img id="pic2" width="122px" src="./img_2.jpg" alt="" />
+      <img id="pic3" width="122px" src="./img_3.jpg" alt="" />
+      <img id="pic4" width="122px" src="./img_4.jpg" alt="" />
+    </div>
+
+    <script>
+        // 2ND METHOD
+    //   let main = document.getElementById("main");
+    //   let pic1 = document.getElementById("pic1");
+    //   let pic2 = document.getElementById("pic2");
+    //   let pic3 = document.getElementById("pic3");
+    //   let pic4 = document.getElementById("pic4");
+
+    //   pic1.addEventListener("click",function(){
+    //      let main = document.getElementById("main");
+    //      main.src=pic1.src
+    //   });
+    //    pic2.addEventListener("click",function(){
+    //      let main = document.getElementById("main");
+    //      main.src=pic2.src
+    //   });
+    //    pic3.addEventListener("click",function(){
+    //      let main = document.getElementById("main");
+    //      main.src=pic3.src
+    //   });
+    //    pic4.addEventListener("click",function(){
+    //      let main = document.getElementById("main");
+    //      main.src=pic4.src
+    //   });
+
+    //   FIRST METHOD
+
+
+    // function ChangeImage(imageTag) {
+    //       let main = document.getElementById("main");
+    //       main.src = imageTag.src
+    // }
+
+    // THIRD METHOD
+    let imageTags =document.getElementsByTagName("img");
+    let counter=0;
+    while (counter<5) {
+        imageTags[counter].addEventListener("click",function(){
+         imageTags[0].src=this.src;
+        })
+    counter++;
+    }
+    </script>
+  </body>
+</html>
